@@ -11,7 +11,13 @@ Este repositorio es un **libro completo de aprendizaje profundo** (*deep learnin
 * **casos de estudio con datos reales** (gasto de clientes, autos, enfermedad cardiaca, abandono de clientes, vidrios forenses, vinos, dígitos, pasajeros de avión, noticias), siempre comparados con líneas base y modelos clásicos;
 * un **resumen** y **ejercicios con respuestas sugeridas** al final de cada capítulo.
 
-Está organizado al estilo de un libro de texto.
+Está organizado al estilo de un libro de texto y es el segundo de una serie de tres:
+
+1. [ML_Py_Libro](https://github.com/gttealainctorw/ML_Py_Libro): aprendizaje automático con scikit-learn.
+2. **DL_Py_Libro** (este): aprendizaje profundo con Keras y TensorFlow.
+3. [LLM_Py_Libro](https://github.com/gttealainctorw/LLM_Py_Libro): modelos de lenguaje y Transformers, hasta un mini-GPT entrenado desde cero.
+
+El capítulo 12 termina donde empieza el tercer libro: el paso de las redes recurrentes a los Transformers.
 
 ## Índice
 
