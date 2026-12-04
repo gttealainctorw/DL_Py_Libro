@@ -1,0 +1,12 @@
+# Modelos generados al ejecutar los cuadernos
+*.pkl
+*.keras
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
